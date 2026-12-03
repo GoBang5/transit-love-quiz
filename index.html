@@ -1,12 +1,47 @@
 <!doctype html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f9f6ef"><title>换乘恋爱 · 关系放映室</title>
-<meta name="description" content="用 51 道情境题回看一段关系，寻找《换乘恋爱》里与你相似的相处方式。">
-<link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="score.js" defer></script><script src="app.js" defer></script>
-</head><body>
-<header><div class="bar"><a class="brand" href="#home"><span class="logo" aria-hidden="true">♥</span>关系放映室</a><nav aria-label="主导航"><a href="#home">测试首页</a><a href="#archive">节目档案</a><a href="#guide">测试说明</a></nav></div></header>
-<main id="main"></main>
-<footer><span>关系放映室</span><span>非官方粉丝创作 · 仅供娱乐与讨论</span></footer>
-</body></html>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eff0f2">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="如果和旧爱住进换乘小屋，你会怎么选？回答 18 道情境题，看看《换乘恋爱》里谁和你的选择相近。">
+  <title>小屋来信 · 换乘恋爱人物测试</title>
+  <link rel="icon" type="image/png" href="assets/envelope.png?v=1.1.0">
+  <link rel="stylesheet" href="style.css?v=8050128c8e66">
+  <script defer src="content.js?v=ec32fecfdedb"></script>
+  <script defer src="calibration.js?v=1.1.0"></script>
+  <script defer src="score.js?v=cc6f551847c2"></script>
+  <script defer src="poster.js?v=c6597f82486e"></script>
+  <script defer src="app.js?v=fded4b9a34fd"></script>
+</head>
+<body>
+  <main class="column">
+    <section id="home-screen" class="home" aria-labelledby="home-title">
+      <p class="wordmark" lang="en">TRANSIT LOVE TEST</p>
+      <h1 id="home-title" tabindex="-1">住进<em>换乘小屋</em>，<br>你最像谁？</h1>
+      <p class="home-sub">和旧爱再次相遇，<br>今晚的匿名短信，你会发给谁？</p>
+      <ul class="chips" aria-label="测试概览"><li>18 道情境题</li><li>约 5 分钟</li></ul>
+      <div class="home-rules">
+        <p>凭第一反应，选你会做的事。答完其中的 <b>15 道人物匹配题</b>，就能看到谁和你的选择相近。选了“不适用”，也可以在结果页补答。</p>
+      </div>
+      <button class="primary start" type="button" data-action="start"><span id="start-label">开始测试</span></button>
+      <button class="text-button restart-home" id="home-again" type="button" data-action="restart" hidden>重新开始</button>
+    </section>
+    <section id="quiz-screen" class="quiz" aria-labelledby="question-title" hidden></section>
+    <section id="result-screen" class="results" aria-labelledby="result-title" hidden></section>
+    <noscript><p>请开启浏览器的 JavaScript 以开始作答。</p></noscript>
+  </main>
+  <footer class="site-footer">
+    <nav class="away-only" aria-label="辅助导航"><a href="#home">测试首页</a></nav>
+    <p>小屋来信 · 非官方节目情境娱乐测试</p>
+  </footer>
+  <dialog id="sheet" aria-labelledby="sheet-title">
+    <div class="sheet-shell">
+      <div class="sheet-head"><h2 id="sheet-title"></h2><button type="button" aria-label="关闭" class="close" data-action="close">×</button></div>
+      <div id="sheet-body"></div>
+    </div>
+  </dialog>
+  <p id="announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></p>
+</body>
+</html>
